@@ -19,7 +19,11 @@ python -m pip check
 
 ### Frozen package
 
-The binary exceeds the ordinary Git file limit. Obtain **term-life-ml-rf-v3.zip** from the project publisher as a separate release asset and place it under `release/`. A Git checkout alone does not contain the estimator. An already verified installation can skip extraction. Load only a trusted package. A joblib file can execute Python during deserialization.
+The frozen model is distributed separately through [GitHub Releases](https://github.com/shehabinsinad/term-life-insurance-onboarding/releases/tag/v1.0.0) because it exceeds the ordinary Git file limit.
+
+Download [**term-life-ml-rf-v3.zip**](https://github.com/shehabinsinad/term-life-insurance-onboarding/releases/download/v1.0.0/term-life-ml-rf-v3.zip) (approximately 141 MiB), create the `release/` directory under `ml-service/` if needed, and place the archive there.
+
+A Git checkout alone does not contain the estimator. An already verified installation can skip extraction. Load only a trusted package. A joblib file can execute Python during deserialization.
 
 | File | SHA-256 |
 | --- | --- |

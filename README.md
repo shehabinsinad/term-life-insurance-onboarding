@@ -6,9 +6,30 @@ An applicant portal for term life insurance, from the first saved draft to an is
 
 ## Applicant portal
 
-| [Sign in](docs/screenshots/01-login.png) | [Home](docs/screenshots/02-home.png) | [Health declarations](docs/screenshots/03-proposal-form.png) | [Policy issued](docs/screenshots/04-issued-policy.png) | [My Policies](docs/screenshots/05-my-policies.png) |
-| --- | --- | --- | --- | --- |
-| <img src="docs/screenshots/01-login.png" alt="Sign-in form" width="155"> | <img src="docs/screenshots/02-home.png" alt="Applicant home" width="155"> | <img src="docs/screenshots/03-proposal-form.png" alt="Questionnaire" width="155"> | <img src="docs/screenshots/04-issued-policy.png" alt="Issued terms and timeline" width="155"> | <img src="docs/screenshots/05-my-policies.png" alt="Two issued contracts" width="155"> |
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="docs/screenshots/01-login.png"><img src="docs/screenshots/previews/01-login.png" alt="Aster Life sign-in form" width="420"></a><br>
+      <strong>Sign in</strong>
+    </td>
+    <td align="center" width="50%">
+      <a href="docs/screenshots/02-home.png"><img src="docs/screenshots/previews/02-home.png" alt="Home with application and policy navigation" width="420"></a><br>
+      <strong>Applicant home</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="docs/screenshots/03-proposal-form.png"><img src="docs/screenshots/previews/03-proposal-form.png" alt="Health questions in the proposal form" width="420"></a><br>
+      <strong>Health declarations</strong>
+    </td>
+    <td align="center" width="50%">
+      <a href="docs/screenshots/05-my-policies.png"><img src="docs/screenshots/previews/05-my-policies.png" alt="Two issued policies with links to their terms" width="420"></a><br>
+      <strong>My Policies</strong>
+    </td>
+  </tr>
+</table>
+
+[View the complete Policy issued screenshot](docs/screenshots/04-issued-policy.png)
 
 - Register or sign in. Start a proposal or continue the one open application allowed per account.
 - Save an incomplete draft, complete eight sections and submit. **My Applications** keeps the entire history, including issued applications.

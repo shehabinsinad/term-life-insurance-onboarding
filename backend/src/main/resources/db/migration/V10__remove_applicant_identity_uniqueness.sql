@@ -1,0 +1,2 @@
+DROP INDEX uq_open_proposal_email_identity;
+DROP INDEX uq_open_proposal_phone_identity;

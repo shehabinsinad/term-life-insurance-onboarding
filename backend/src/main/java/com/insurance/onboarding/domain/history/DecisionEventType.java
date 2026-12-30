@@ -1,0 +1,33 @@
+package com.insurance.onboarding.domain.history;
+
+/**
+ * Business events recorded during the term life
+ * insurance onboarding lifecycle.
+ */
+public enum DecisionEventType {
+
+    DRAFT_CREATED,
+    DRAFT_EXPIRED,
+
+    SUBMITTED,
+
+    VALIDATION_PASSED,
+    VALIDATION_FAILED,
+
+    REOPENED_FOR_CORRECTION,
+
+    WITHDRAWN,
+
+    UNDERWRITING_ATTEMPT_STARTED,
+    UNDERWRITING_ASSESSMENT_COMPLETED,
+    UNDERWRITING_ATTEMPT_FAILED,
+    UNDERWRITING_PENDING,
+
+    INSURANCE_OFFER_CREATED,
+    INSURANCE_OFFER_WITHDRAWN,
+
+    INSURANCE_OFFER_ACCEPTED,
+    INSURANCE_OFFER_REJECTED,
+
+    POLICY_ISSUED
+}
